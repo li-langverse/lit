@@ -6,7 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Added
+### Changed
 
+- Ecosystem: bump `lic_version` pin to `studio-ui-ux-progress` (upstream `li-langverse/lic` release).
+
+### Added
 
 - Agent-kit sync and release-notes policy (roadmap v1.1.0).
