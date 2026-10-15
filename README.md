@@ -1,6 +1,6 @@
-# lit — Li test runner
+﻿# lit â€” Li test runner
 
-**lit** runs package tests and enforces **≥ 80%** line coverage (CLI v1). It ships alongside **lip** in the [lip](https://github.com/li-langverse/lip) repository layout; this repo tracks the **lit** subtree and CI.
+**lit** runs package tests and enforces **â‰¥ 80%** line coverage (CLI v1). It ships alongside **lip** in the [lip](https://github.com/li-langverse/lip) repository layout; this repo tracks the **lit** subtree and CI.
 
 ## Status
 
@@ -27,4 +27,8 @@ cd ../lit && ./scripts/ci.sh
 
 ## Agents
 
-[AGENTS.md](AGENTS.md) · [roadmap engineering standards](https://github.com/li-langverse/roadmap/blob/main/docs/ecosystem/engineering-standards.md)
+[AGENTS.md](AGENTS.md) Â· [roadmap engineering standards](https://github.com/li-langverse/roadmap/blob/main/docs/ecosystem/engineering-standards.md)
+
+## License
+
+Copyright (C) 2026 Julian. Licensed under the [GNU General Public License v3.0](LICENSE).
